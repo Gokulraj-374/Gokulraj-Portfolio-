@@ -60,7 +60,7 @@ const About = () => {
         {/* <Image src={astronaut} alt="astronaut" className="absolute z-[-1] h-80 -right-20 animation top-28" /> */}
       </div>
 
-      <div className='mt-20 flex-wrap justify-center gap-10 hidden md:flex'>
+      <div className='mt-20 flex flex-wrap justify-center gap-10'>
         {services.map((service, index) => (
           <ServiceCard key={service.title} index={index} {...service} />
         ))}
