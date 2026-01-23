@@ -43,7 +43,7 @@ const Tech = () => {
             loop
             muted
             autoPlay
-            src={`${process.env.NEXT_PUBLIC_BASE_PATH}/cards-video.webm`}
+            src="/cards-video.webm"
           ></video>
         </div>
 
