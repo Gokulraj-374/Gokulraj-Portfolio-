@@ -14,7 +14,7 @@ const Tech = () => {
 
   React.useEffect(() => {
     const handleResize = () => {
-      if (window.innerWidth < 480) setRadius(150);
+      if (window.innerWidth < 480) setRadius(160);
       else if (window.innerWidth < 768) setRadius(180);
       else setRadius(280);
     };
@@ -72,7 +72,7 @@ const Tech = () => {
                   y: { duration: 3 + Math.random() * 2, repeat: Infinity, ease: "easeInOut" },
                 }}
               >
-                <div className='w-14 h-14 sm:w-20 sm:h-20 md:w-28 md:h-28 flex items-center justify-center'>
+                <div className='w-12 h-12 sm:w-20 sm:h-20 md:w-28 md:h-28 flex items-center justify-center'>
                   <Skills name={technology.name} icon={technology.icon} index={index} />
                 </div>
               </motion.div>
