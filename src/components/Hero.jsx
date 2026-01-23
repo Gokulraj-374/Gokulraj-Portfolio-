@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 
 import Image from "next/image";
 // import heroImg from "../assets/hero_profile.jpg"
-import gokul from "../assets/profile.jpg";
+import gokul from "../assets/profile.png";
 const Hero = () => {
   return (
     <section
