@@ -26,6 +26,7 @@ import {
 
   python,
   sql,
+  seyone,
 } from "../assets";
 
 export const navLinks = [
@@ -152,6 +153,32 @@ const technologies = [
 ];
 
 const projects = [
+  {
+    name: "Seyone Medical Coding Academy",
+    description: "Developed and deployed a professional website for Seyone Medical Coding Academy based on client requirements, handling full-stack design, development, and Google hosting. Implemented responsive UI, course management sections, registration, and chatbot integration to enhance user experience and online presence.",
+    features: [
+      "Designed and developed a responsive, professional website tailored to client specifications.",
+      "Integrated course management and student registration features.",
+      "Implemented a chatbot to improve user engagement and support."
+    ],
+    tags: [
+      {
+        name: "FullStack",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "GoogleHosting",
+        color: "green-text-gradient",
+      },
+      {
+        name: "ResponsiveUI",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: seyone,
+    source_code_link: "https://seyone.in/",
+    live_link: "https://seyone.in/",
+  },
   {
     name: "Lifesky",
     description:

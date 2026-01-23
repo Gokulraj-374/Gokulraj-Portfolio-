@@ -35,7 +35,7 @@ import tesla from "./company/tesla.png";
 
 import lifesky from "./lifesky.png";
 import foodshare from "./foodshare.png";
-import campusfinder from "./campusfinder.png";
+import seyone from "./seyone.png";
 
 export {
   logo,
@@ -66,6 +66,7 @@ export {
   lifesky,
   foodshare,
   campusfinder,
+  seyone,
   //   nextjs,
   //   express,
   java,
