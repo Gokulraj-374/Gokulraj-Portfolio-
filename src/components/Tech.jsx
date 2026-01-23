@@ -14,7 +14,7 @@ const Tech = () => {
 
   React.useEffect(() => {
     const handleResize = () => {
-      if (window.innerWidth < 480) setRadius(120);
+      if (window.innerWidth < 480) setRadius(150);
       else if (window.innerWidth < 768) setRadius(180);
       else setRadius(280);
     };
@@ -52,7 +52,7 @@ const Tech = () => {
           {technologies.map((technology, index) => {
             const angle = (index / technologies.length) * 2 * Math.PI;
             const x = Math.cos(angle) * radius;
-            const y = Math.sin(angle) * (radius * 0.6); // Slightly elliptical
+            const y = Math.sin(angle) * (radius * 0.8); // Less compressed ellipse
 
             return (
               <motion.div
@@ -72,7 +72,7 @@ const Tech = () => {
                   y: { duration: 3 + Math.random() * 2, repeat: Infinity, ease: "easeInOut" },
                 }}
               >
-                <div className='w-20 h-20 md:w-28 md:h-28 flex items-center justify-center'>
+                <div className='w-14 h-14 sm:w-20 sm:h-20 md:w-28 md:h-28 flex items-center justify-center'>
                   <Skills name={technology.name} icon={technology.icon} index={index} />
                 </div>
               </motion.div>
