@@ -14,17 +14,16 @@ import {
   git,
   //   figma,
   //   docker,
-  carrent,
-  jobit,
   lifesky,
-  tracker,
+  foodshare,
+  campusfinder,
   //   threejs,
   //   nextjs,
   //   express,
   java,
   //   jwt,
-  nextauth,
-  socialSphere,
+
+
   python,
   sql,
 } from "../assets";
@@ -163,24 +162,16 @@ const projects = [
     ],
     tags: [
       {
-        name: "NextJs",
+        name: "HTML",
         color: "blue-text-gradient",
       },
       {
-        name: "ExpressJs",
+        name: "CSS",
         color: "green-text-gradient",
       },
       {
-        name: "Socket.io",
+        name: "JavaScript",
         color: "pink-text-gradient",
-      },
-      {
-        name: "Tailwind",
-        color: "orange-text-gradient",
-      },
-      {
-        name: "NodeJs",
-        color: "blue-text-gradient",
       },
     ],
     image: lifesky,
@@ -188,155 +179,53 @@ const projects = [
     live_link: "https://gokulraj374.neocities.org/Booksky/lifesky/intex",
   },
   {
-    name: "Hayasaka",
+    name: "FoodShare India",
     description:
-      "A dynamic full-stack music streaming web application with Next.js 13 and MongoDB.",
+      "Developed FoodShare India, an AI-powered web application using YouWare to connect food donors with nearby people in need.",
     features: [
-      "User authentication using NextAuth.js with JWT and OAuth providers.",
-      "Redux to Manage app state effectively.",
-      "Play, pause, skip, and control the playback of songs.",
-      "Users can Create, update and delete their own playlists.",
-      "Add songs to favorites in one click.",
-      "Auto adds similar songs to the queue.",
-      "Swipe and touch gestures for touch-responsive devices.",
-      "Display song details such as title, artist, album, and album artwork.",
-      "PWA (Progressive Web App) support. ",
+      "The platform enables easy listing and requesting of surplus food to reduce waste and fight hunger.",
+      "Built entirely through AI-based no-code 'vibe coding' with auto-generated UI, backend, and database.",
+      "Demonstrates the use of AI for rapid, scalable, and socially impactful web application development.",
     ],
     tags: [
       {
-        name: "react",
+        name: "youWare",
         color: "blue-text-gradient",
       },
       {
-        name: "mongodb",
-        color: "green-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "pink-text-gradient",
-      },
-      {
-        name: "nextjs",
-        color: "orange-text-gradient",
-      },
-      {
-        name: "nextauth",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "redux",
+        name: "Vibecoding",
         color: "green-text-gradient",
       },
     ],
-    image: carrent,
-    source_code_link: "https://github.com/gokulrajv247/hayasaka",
-    live_link: "https://hayasaka.live/",
+    image: foodshare,
+    source_code_link: "https://youware.app/project/56scpfxpcz",
+    live_link: "https://youware.app/project/56scpfxpcz?invite_code=BC3N3RWU4D",
   },
   {
-    name: "Study Notion",
-    description: "Developed an educational technology website with CMS.",
-    features: [
-      "Implemented Email verification and using OTP user authentication and login/signup functionality using JWT for secure access to the platform.",
-      "Students can browse and purchase courses. Instructors can create new courses, edit existing courses, and delete courses they have created.",
-      "Integrated MongoDB database to store user information, course data, and progress tracking.",
-      "Employed RESTful API principles for seamless communication between the frontend and backend systems.",
-      "Razorpay payment integration.",
-      "PWA (Progressive Web App) support.",
-    ],
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "restapi",
-        color: "green-text-gradient",
-      },
-      {
-        name: "ExpressJs",
-        color: "pink-text-gradient",
-      },
-      {
-        name: "mongodb",
-        color: "orange-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "nodejs",
-        color: "green-text-gradient",
-      },
-    ],
-    image: jobit,
-    source_code_link: "https://github.com/gokulrajv247/Study-Notion-master",
-    live_link: "https://studynotion-master.vercel.app/",
-  },
-  {
-    name: "FlipKart Price Tracker",
+    name: "Campus Finder System",
     description:
-      "Chrome extension to track FlipKart product prices and send an alert to users when prices go below the user-selected price.",
+      "Developed an AI-powered Lost & Found web portal using Zapier automation and no-code/low-code tools. Enabled students to report, track, and recover lost items through automated forms and smart matching.",
     features: [
-      "Users can add products to the watchlist by clicking on the extension icon on the product page.",
-      "Users can set a price alert by entering the desired price for the product.",
+      "Implemented email notifications, secure database management, gallery view, and an admin dashboard.",
+      "Integrated intelligent workflows to streamline communication and improve recovery time and user experience.",
     ],
     tags: [
       {
-        name: "JavaScript",
+        name: "ZapierAutomation",
         color: "blue-text-gradient",
       },
       {
-        name: "Chrome Extension",
+        name: "NoCode",
         color: "green-text-gradient",
       },
       {
-        name: "ReactJs",
+        name: "LowCode",
         color: "pink-text-gradient",
       },
     ],
-    image: tracker,
-    source_code_link: "https://github.com/gokulrajv247/FlipKart-Price-Tracker",
-    live_link:
-      "https://chromewebstore.google.com/detail/fliptrack-flipkart-price/pekpfcghlbljghaojdlajgpceebobokd?hl=en",
-  },
-  {
-    name: "Social Sphere",
-    description:
-      "A full-stack social media application with user authentication, infinite scroll, and image and video uploads.",
-    features: [
-      "User authentication using JWT and OAuth providers.",
-      "Infinite scroll for posts.",
-      "Image and video uploads.",
-      "Like, comment, and share posts.",
-      "Follow and unfollow users.",
-      "Dark mode support.",
-    ],
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "nodejs",
-        color: "green-text-gradient",
-      },
-      {
-        name: "Supabase",
-        color: "pink-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "orange-text-gradient",
-      },
-      {
-        name: "redux",
-        color: "blue-text-gradient",
-      },
-    ],
-    image: socialSphere,
-    source_code_link: "https://github.com/gokulrajv247/SocialSphere",
-    live_link: "https://socialspherex.vercel.app/",
+    image: campusfinder,
+    source_code_link: "https://campus-finder-portal.zapier.app",
+    live_link: "https://campus-finder-portal.zapier.app",
   },
 ];
 

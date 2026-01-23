@@ -1,15 +1,15 @@
-'use client'
+"use client";
 import React, { useRef, useState } from "react";
 import { motion } from "framer-motion";
 import emailjs from "@emailjs/browser";
+import { toast } from "react-hot-toast";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 import { styles } from "../styles";
 import { EarthCanvas } from "./canvas";
 import { SectionWrapper } from "./hoc";
 import { slideIn } from "../utils/motion";
-import { toast } from "react-hot-toast";
 import { socialLinks } from "../constants/constants";
-import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 const Contact = () => {
   const formRef = useRef();
@@ -32,57 +32,58 @@ const Contact = () => {
   };
 
   const handleSubmit = (e) => {
-    console.log('Service ID: ', process.env.MAIL_PASS);
     e.preventDefault();
     if (!form.name || !form.email || !form.message) {
       toast.error("Please fill all the fields.");
       return;
     }
     setLoading(true);
-    try {
-      emailjs
-        .send(
-          process.env.SERVICE_ID,
-          process.env.TEMPLATE_ID,
-          {
-            from_name: form.name,
-            to_name: "Gokulraj V",
-            from_email: form.email,
-            to_email: "gokulrajv247@gmail.com",
-            message: form.message,
-          },
-          process.env.PUBLIC_KEY
-        )
-        .then(
-          () => {
-            setLoading(false);
-            toast.success("Thanks for reaching out. I'll get back to you soon.");
 
-            setForm({
-              name: "",
-              email: "",
-              message: "",
-            });
-          },
-          (error) => {
-            setLoading(false);
-            console.error('FAILED...', error);
+    // PASTE YOUR EMAILJS KEYS HERE
+    // Get them from: https://dashboard.emailjs.com/
+    const serviceId = process.env.NEXT_PUBLIC_SERVICE_ID;
+    const templateId = process.env.NEXT_PUBLIC_TEMPLATE_ID;
+    const publicKey = process.env.NEXT_PUBLIC_PUBLIC_KEY;
 
-            toast.error("Oops! Something went wrong. Please try again.");
-          }
+    emailjs
+      .send(
+        serviceId,
+        templateId,
+        {
+          from_name: form.name,
+          to_name: "Gokulraj V",
+          from_email: form.email,
+          to_email: "gokulrajv247@gmail.com",
+          message: form.message,
+        },
+        publicKey
+      )
+      .then(
+        () => {
+          setLoading(false);
+          toast.success("Thanks for reaching out. I'll get back to you soon.");
 
-        );
-    } catch (error) {
-      setLoading(false);
-      console.error('FAILED...', error);
-      toast.error("Oops! Something went wrong. Please try again.");
-    }
+          setForm({
+            name: "",
+            email: "",
+            message: "",
+          });
+        },
+        (error) => {
+          setLoading(false);
+          console.error('FAILED...', error);
+          toast.error("Oops! Something went wrong. Please try again.");
+        }
+      )
+      .catch((error) => {
+        setLoading(false);
+        console.error('FAILED...', error);
+        toast.error("Oops! Something went wrong. Please try again.");
+      });
   };
 
   return (
-    <div
-      className={`xl:mt-12 flex xl:flex-row flex-col gap-10 overflow-hidden`}
-    >
+    <div className={`xl:mt-12 flex xl:flex-row flex-col gap-10 overflow-hidden`}>
       <motion.div
         variants={slideIn("left", "tween", 0.2, 1)}
         className='flex-[0.75] bg-black-100 bg-opacity-80 p-8 rounded-2xl'

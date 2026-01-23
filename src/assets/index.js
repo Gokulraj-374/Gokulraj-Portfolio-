@@ -33,11 +33,9 @@ import shopify from "./company/shopify.png";
 import starbucks from "./company/starbucks.png";
 import tesla from "./company/tesla.png";
 
-import carrent from "./carrent.png";
-import jobit from "./jobit.png";
 import lifesky from "./lifesky.png";
-import tracker from "./tracker.png";
-import socialSphere from "./socialSphere.png";
+import foodshare from "./foodshare.png";
+import campusfinder from "./campusfinder.png";
 
 export {
   logo,
@@ -65,11 +63,9 @@ export {
   shopify,
   starbucks,
   tesla,
-  carrent,
-  jobit,
   lifesky,
-  tracker,
-  socialSphere,
+  foodshare,
+  campusfinder,
   //   nextjs,
   //   express,
   java,
