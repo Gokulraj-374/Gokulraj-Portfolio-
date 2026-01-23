@@ -50,60 +50,48 @@ const ProjectCard = ({
 
 
   return (
-    <div className='bg-tertiary bg-opacity-70 p-5 rounded-2xl gap-4'>
-      <h3 className='text-white font-bold text-[28px] flex gap-2 items-center my-2 '>{name}<HiLink size={15} /></h3>
-      <div className='lg:flex gap-10 lg:flex-row lg:justify-between lg:items-center'>
-        <Tilt className=' lg:w-[90%] lg:h-[90%] w-full h-full'
-
+    <div className='bg-tertiary bg-opacity-70 p-5 rounded-2xl flex flex-col h-full'>
+      <div className='relative w-full h-[230px]'>
+        <Tilt
+          options={{
+            max: 45,
+            scale: 1,
+            speed: 450,
+          }}
+          className='w-full h-full'
         >
-          <div className='relative cursor-pointer flex justify-between transition-all duration-500'>
-            {image && (
-              <img
-                src={image.src || image}
-                alt='project_image'
-                className=' h-full w-full object-cover rounded-2xl'
-              />
-            )}
+          {image && (
+            <img
+              src={image.src || image}
+              alt='project_image'
+              className='h-full w-full object-cover rounded-2xl'
+            />
+          )}
+
+          <div className='absolute inset-0 flex justify-end m-3 card-img_hover gap-2'>
+            <div
+              onClick={() => window.open(source_code_link, "_blank")}
+              className='black-gradient w-10 h-10 rounded-full flex justify-center items-center cursor-pointer'
+            >
+              <ImGithub size={20} className="text-[#915EFF]" />
+            </div>
+            <div
+              onClick={() => window.open(live_link, "_blank")}
+              className='black-gradient w-10 h-10 rounded-full flex justify-center items-center cursor-pointer'
+            >
+              <HiLink size={20} className="text-[#915EFF]" />
+            </div>
           </div>
         </Tilt>
-        <div className='flex sm:flex lg:flex-col gap-8 mt-3'>
-          <motion.div ref={refLiveLink} onMouseMove={onMouseMoveLiveLink} onMouseLeave={onMouseLeave}
-            animate={{ x: positionLiveLink.x, y: positionLiveLink.y }}
-            transition={{
-              type: 'spring',
-              stiffness: 130,
-              damping: 50,
-              mass: 0.1,
-            }}>
-            <button onClick={() => window.open(live_link, "_blank")} className=" text-gradient lg:w-[10%] flex justify-center">
-              <p className=" font-semibold text-sm lg:text-[24px] hover:scale-105 transition-all duration-200 flex gap-2 items-center p-3 border-2 rounded-full border-secondary text-[#915EFF] ">
-                <HiLink size={30} className=" " />
-              </p>
-            </button>
-          </motion.div>
-          <motion.div ref={refSourceCodeLink} onMouseMove={onMouseMoveSourceCodeLink} onMouseLeave={onMouseLeave}
-            animate={{ x: positionSourceCodeLink.x, y: positionSourceCodeLink.y }}
-            transition={{
-              type: 'spring',
-              stiffness: 130,
-              damping: 50,
-              mass: 0.1,
-            }}>
-            <button onClick={() => window.open(source_code_link, "_blank")} className=" text-gradient lg:w-[10%] flex justify-center">
-              <p className="text-white font-semibold text-sm lg:text-[24px] hover:scale-105 transition-all duration-200 flex gap-2 items-center p-3 border-2 rounded-full border-secondary hover:bg-black ">
-                <ImGithub size={30} className=" text-[#915EFF]" />
-              </p>
-            </button>
-          </motion.div>
-        </div>
       </div>
 
-      <div>
-        <div className='mt-5'>
-          <p className='mt-2 text-gray-300 text-[19px] font-semibold mb-2'>{description}</p>
-          <ul className=" list-disc text-sm text-gray-300 ml-3 h-0 overflow-hidden">
-            {features.map((feature, index) => (
-              <li key={index} className=" mb-2">{feature}</li>
+      <div className='mt-5 flex-1 flex flex-col justify-between'>
+        <div>
+          <h3 className='text-white font-bold text-[24px] flex gap-2 items-center'>{name}</h3>
+          <p className='mt-2 text-gray-300 text-[16px] font-semibold leading-[24px]'>{description}</p>
+          <ul className="list-disc text-sm text-gray-300 ml-3 h-0 overflow-hidden">
+            {features && features.map((feature, index) => (
+              <li key={index} className="mb-2">{feature}</li>
             ))}
           </ul>
         </div>
@@ -146,7 +134,7 @@ const Works = () => {
         </div>
       </div>
 
-      <div className='mt-20 flex flex-col gap-7'>
+      <div className='mt-20 grid grid-cols-1 md:grid-cols-2 gap-7'>
         {projects.map((project, index) => (
           <ProjectCard key={`project-${index}`} index={index} {...project} />
         ))}
