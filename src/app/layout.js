@@ -9,12 +9,6 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata = {
   title: "Gokulraj V",
   description: "Gokulraj V is a full stack developer.",
-  icons: {
-    icon: '/profile.png',
-  },
-  openGraph: {
-    images: '/profile.png',
-  },
 };
 
 export default function RootLayout({ children }) {
