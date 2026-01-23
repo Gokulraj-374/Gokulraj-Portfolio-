@@ -35,6 +35,7 @@ import tesla from "./company/tesla.png";
 
 import lifesky from "./lifesky.png";
 import foodshare from "./foodshare.png";
+import campusfinder from "./campusfinder.png";
 import seyone from "./seyone.png";
 
 export {
